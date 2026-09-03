@@ -34,4 +34,4 @@
 - Linux: `build_app_image.sh` لـ AppImage و`build_deb_rmp.sh` للحزم.
 - Debian/PPA: ملفات التحكم والـ maintainer scripts داخل `debian/`.
 
-التالي: [[Contributing|المساهمة والتطوير]].
+التالي: [[Contributing|المساهمة والتطوير]](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/Contributing).
