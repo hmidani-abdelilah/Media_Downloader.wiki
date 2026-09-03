@@ -40,7 +40,7 @@ git switch -c fix/short-description
 - وظائف التحويل والضغط العامة في `convert.py`.
 - اكتشاف الملفات التنفيذية في وحدات الفحص والمسارات.
 
-راجع [[Architecture|البنية التقنية]] قبل تغيير دورة المهمة أو الإلغاء أو التغليف.
+راجع [[Architecture|البنية التقنية](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/Architecture)] قبل تغيير دورة المهمة أو الإلغاء أو التغليف.
 
 ## البلاغات الأمنية
 
