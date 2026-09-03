@@ -6,10 +6,10 @@
 
 ## ابدأ من هنا
 
-1. راجع [[Installation|التثبيت]] واختر الطريقة المناسبة لنظامك.
-2. اتبع [[User-Guide|دليل الاستخدام]] لتنفيذ أول عملية تنزيل.
-3. انتقل إلى [[Advanced-Features|الميزات المتقدمة]] للقوائم، الترجمة، القص، الضغط وملفات cookies.
-4. عند ظهور مشكلة، راجع [[Troubleshooting|استكشاف الأخطاء وإصلاحها]] ثم [[FAQ|الأسئلة الشائعة]].
+1. راجع [[Installation|التثبيت](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/Installation)] واختر الطريقة المناسبة لنظامك.
+2. اتبع [[User-Guide|دليل الاستخدام](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/User%E2%80%90Guide)] لتنفيذ أول عملية تنزيل.
+3. انتقل إلى [[Advanced-Features|الميزات المتقدمة](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/Advanced%E2%80%90Features)] للقوائم، الترجمة، القص، الضغط وملفات cookies.
+4. عند ظهور مشكلة، راجع [[Troubleshooting|استكشاف الأخطاء وإصلاحها](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/Troubleshooting)] ثم [[FAQ|الأسئلة الشائعة](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/FAQ)].
 
 ## أبرز الإمكانات
 
