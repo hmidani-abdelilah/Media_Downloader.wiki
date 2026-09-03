@@ -44,4 +44,4 @@ ar,en,fr
 
 استخدم القوائم لاختيار العربية أو الإنجليزية أو الفرنسية، وتحديد المظهر الفاتح أو الداكن أو المتوافق مع النظام.
 
-للقص والضغط وملفات cookies وAria2c راجع [[Advanced-Features|الميزات المتقدمة]].
+للقص والضغط وملفات cookies وAria2c راجع [[Advanced-Features|الميزات المتقدمة]](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/Advanced%E2%80%90Features).
