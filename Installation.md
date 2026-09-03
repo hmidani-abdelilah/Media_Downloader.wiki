@@ -77,6 +77,6 @@ python app.py
 
 ## التحقق
 
-يجب أن تفتح الواجهة الرئيسية دون خطأ. إذا لم يتعرف التطبيق على FFmpeg أو Aria2c، راجع [[Troubleshooting#عدم-العثور-على-ffmpeg-أو-aria2c|استكشاف الأخطاء]].
+يجب أن تفتح الواجهة الرئيسية دون خطأ. إذا لم يتعرف التطبيق على FFmpeg أو Aria2c، راجع [[Troubleshooting#عدم-العثور-على-ffmpeg-أو-aria2c|استكشاف الأخطاء]](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/Troubleshooting).
 
-التالي: [[User-Guide|دليل الاستخدام]].
+التالي: [[User-Guide|دليل الاستخدام]](https://github.com/hmidani-abdelilah/Media_Downloader/wiki/User%E2%80%90Guide).
